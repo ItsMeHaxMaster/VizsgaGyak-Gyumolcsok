@@ -14,7 +14,7 @@ A full-stack web application for managing a collection of fruits with images. Bu
 ## Project Structure
 
 ```
-Gyumolcsok/
+VizsgaGyak-Gyumolcsok/
 ├── Api/                      # Backend API
 │   ├── index.js              # Express server and database endpoints
 │   └── package.json
@@ -29,6 +29,13 @@ Gyumolcsok/
 │       ├── package.json
 │       ├── vite.config.ts
 │       └── tsconfig.json
+├── Desktop/Fruits/           # Desktop applications
+│   ├── Fruits.slnx           # Visual Studio solution file
+│   ├── gyumolcs.csv          # Fruit data
+│   ├── erkezes.csv           # Delivery/receipt data
+│   ├── ConsoleApp/           # C# console application
+│   ├── DataAccess/           # C# data access library (CSV reading)
+│   └── GUIApp/               # C# Windows Forms GUI application
 └── README.md
 ```
 
@@ -47,11 +54,19 @@ Gyumolcsok/
 - MySQL (mysql2/promise)
 - CORS enabled
 
+### Desktop
+
+- .NET 10.0
+- C#
+- Windows Forms (GUIApp)
+- CSV data access
+
 ## Prerequisites
 
 - Node.js (v14 or higher)
 - npm or yarn
 - MySQL database server
+- .NET 10.0 SDK (for Desktop applications)
 - Environment variables configured
 
 ## Setup Instructions
