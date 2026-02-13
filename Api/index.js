@@ -99,10 +99,25 @@ app.delete("/fruits/:id", async (req, res) => {
   }
 });
 
+app.get("/erkezes/:gyumolcsid", async (req, res) => {
+  const { gyumolcsid } = req.params;
+  try {
+    const [rows] = await db.execute(
+      "SELECT * FROM erkezes WHERE gyumolcsid = ?",
+      [gyumolcsid],
+    );
+    if (rows.length === 0) {
+      res.status(404).json({ message: "No deliveries found for this fruit" });
+    } else {
+      res.json(rows);
+    }
+  } catch (error) {
+    res.status(500).json({ message: "Database error", error });
+  }
+});
+
 app.listen(PORT, () => {
   console.log(
     `Server is running on port http://localhost:${process.env.PORT}/fruits`,
   );
 });
-
-// DELETE /fruits/:id – Egy gyümölcs törlése.
