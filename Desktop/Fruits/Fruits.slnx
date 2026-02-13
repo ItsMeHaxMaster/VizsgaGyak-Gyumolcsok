@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsoleApp/ConsoleApp.csproj" />
+  <Project Path="DataAccess/DataAccess.csproj" Id="e11360cd-b75f-4237-ac2b-383db1536c1c" />
+  <Project Path="GUIApp/GUIApp.csproj" Id="f4235b14-567d-4fef-8314-1bb882d321c4" />
+</Solution>
